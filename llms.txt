@@ -1,0 +1,6 @@
+# Pauli axis leakage
+
+How much information lets one real source counterfeit perfect sign comparisons? Start at README.md and science/README.md. In science/triangle.md the other two sources are exactly hiding, independent and mutually perfect. Read the positive-cover argument before interpreting the one-half threshold.
+How does prior dependence change the task? See science/network.md for weighted vertex deletion, edge contraction, and the real two-qubit signal used for a parity correction.
+The graph result is up to constants. The sharp triangle threshold uses a different assumption on the references.
+Use learning/README.md for the 30 conceptual milestones, references/README.md for comparisons, references/bibliography.md for citations, and verification/README.md to run verification/check.py.
